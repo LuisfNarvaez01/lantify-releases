@@ -1,17 +1,18 @@
 {
-  "version": "3.7.0",
-  "buildDate": "2026-11-26",
+  "version": "3.9.0",
+  "buildDate": "2026-12-02",
   "name": "Lantify POS",
-  "releaseName": "Lantify POS v3.7.0",
+  "releaseName": "Lantify POS v3.9.0",
   "updateCheckUrl": "https://raw.githubusercontent.com/LuisfNarvaez01/lantify-releases/main/version.json",
-  "changelog": "Lantify POS v3.7.0: Proyecta entra con tu cuenta de Lantify (o solo, si la caja está en ese computador) · Plan solo Proyecta · Sin DJ en cabina, la caja aprueba los pedidos de canciones o lo deja al piloto automático · Avisos de Proyecta en toda la caja",
+  "changelog": "Lantify POS v3.9.0: Lantify Fidelización: sellos, puntos o cashback, niveles VIP y cupones · Estadísticas de clientes: quién volvió, en riesgo y perdidos · Estrategias automáticas por aviso del Wallet · Canje de saldo y cupones en la caja · Tarjeta del cliente y pase de Google Wallet renovados",
   "features": [
-    "Proyecta entra con tu cuenta de Lantify (o solo, si la caja está en ese computador)",
-    "Plan solo Proyecta",
-    "Sin DJ en cabina, la caja aprueba los pedidos de canciones o lo deja al piloto automático",
-    "Avisos de Proyecta en toda la caja"
+    "Lantify Fidelización: sellos, puntos o cashback, niveles VIP y cupones",
+    "Estadísticas de clientes: quién volvió, en riesgo y perdidos",
+    "Estrategias automáticas por aviso del Wallet",
+    "Canje de saldo y cupones en la caja",
+    "Tarjeta del cliente y pase de Google Wallet renovados"
   ],
   "fixes": [],
   "package": "update-package-latest.zip",
-  "sha256": "1719996c7cb0e8d860461d920c685ed966df86fe9538258beaf7704ec6253405"
+  "sha256": "602eb8533a0e8a57e993d0712f5eeb8caac84dc1d0c07867ac7f8c59dd69644d"
 }
